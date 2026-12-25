@@ -1,0 +1,9 @@
+{
+  "name": "Vault — Personal Wardrobe",
+  "short_name": "Vault",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "description": "Your personal digital wardrobe."
+}
